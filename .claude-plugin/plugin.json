@@ -1,6 +1,6 @@
 {
   "name": "lookout",
-  "version": "1.0.1",
+  "version": "1.1.0",
   "description": "Screens every shell command and every file Claude writes, before either lands. Blocks the dangerous, asks on anything that changes state.",
   "author": {
     "name": "chris-peterson"
