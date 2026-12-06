@@ -23,7 +23,11 @@
 - The docs qualify `auto` as the default for a session with no permission
   mode configured: as of Claude Code 2.1.326, a session takes the
   organization's server-managed `defaultMode` once settings load. The ambient
-  note, README, `/ClaudeWatch:learn`, and `SPEC.md` `[OUT-04]` carry it.
+  note, README, `/lookout:learn`, and `SPEC.md` `[OUT-04]` carry it.
+- `CLAUDE_CODE_AUTO_MODE_SERVER=0` is no longer offered as a lasting fix for
+  `auto` sessions where the server check can't run: Claude Code 2.1.327
+  announced that an upcoming release removes that fallback. The README and
+  `/lookout:learn` say so.
 
 ## 1.0.1
 
