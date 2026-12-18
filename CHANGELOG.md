@@ -1,5 +1,17 @@
 # Changelog
 
+## Unreleased
+
+### Other
+
+- The docs track two Claude Code changes to whether an `ask` reaches you. An
+  `auto` session that can't reach the server check asks in more cases instead
+  of denying (2.1.339; 2.1.337 in VS Code, Desktop, and background agents). A
+  headless `auto` run whose safety check couldn't judge an action now ends
+  with an error and exit 1 (2.1.337).
+- `/lookout:learn` and `/lookout:rules` always run in the main conversation,
+  where you approve the changes they propose.
+
 ## 1.1.0
 
 ### Breaking
